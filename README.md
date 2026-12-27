@@ -1,24 +1,31 @@
 # Out of Milk, Skimmed
 
-Search all your [Out of Milk](https://web.outofmilk.com/) lists from any list page, move or delete what you find, and clear out duplicates.
+A free userscript that adds search to the [Out of Milk](https://web.outofmilk.com/) web app. Search all your lists at once, move items between lists, and find and remove duplicates.
 
 **[Install from Greasy Fork](https://greasyfork.org/scripts/613164-out-of-milk-skimmed-search-move-dedupe-your-lists)**
 
 ![Find duplicates showing two copies of coffee beans and three of milk, spread over several lists](screenshots/find-duplicates.png)
 
-## What it does
+## Search all your Out of Milk lists
 
-- **Search all lists.** A search box above your lists shows matches from every list without leaving the page. Items you've checked off are crossed out.
-- **Move** an item to another shopping list. If that list already has it, you're told before you move it. The result stays put and shows its new list.
-- **Go to List** opens the list the item is on.
-- **Delete** the item. You see exactly what will go, and confirm it first.
-- **Find duplicates** shows every name that's on your shopping lists more than once, with the date each copy was added. Capital letters don't matter.
-  - **Keep this** keeps one copy and deletes the others, after showing you which is which.
-  - Once a name is down to one copy, **Hide uniques** gets it out of the way.
+A search box above your lists shows matches from every list, without leaving the page. Items you've checked off are crossed out, and **Go to List** opens the list an item is on.
+
+![Searching for milk across all Out of Milk lists](screenshots/search-results.png)
+
+## Move items between lists
+
+Click **Move** on a search result and pick another shopping list. If that list already has the item, you're told before you move it. The result stays put and shows its new list.
+
+**Delete** is there too. You see exactly what will go, and confirm it first.
 
 Move, Go to List and Delete are also added to the site's own List Search page, with a link to Find duplicates.
 
-![Searching for milk across all lists](screenshots/search-results.png)
+## Remove duplicates from Out of Milk
+
+**Find duplicates** shows every name that's on your shopping lists more than once, with the date each copy was added. Capital letters don't matter.
+
+- **Keep this** keeps one copy and deletes the others, after showing you which is which.
+- Once a name is down to one copy, **Hide uniques** gets it out of the way.
 
 ![The Keep this box, listing the copy to keep and the two to delete](screenshots/keep-this.png)
 
