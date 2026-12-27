@@ -1,6 +1,6 @@
 # Out of Milk, Skimmed
 
-A free userscript that adds search to the [Out of Milk](https://web.outofmilk.com/) web app. Search all your lists at once, move items between lists, and find and remove duplicates.
+A userscript that adds search to the Out of Milk web app at [outofmilk.com](https://web.outofmilk.com/). Search all your lists at once, move items between lists, and find and remove duplicates.
 
 **[Install from Greasy Fork](https://greasyfork.org/scripts/613164-out-of-milk-skimmed-search-move-dedupe-your-lists)**
 
