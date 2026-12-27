@@ -2,6 +2,8 @@
 
 Search all your [Out of Milk](https://web.outofmilk.com/) lists from any list page, move or delete what you find, and clear out duplicates.
 
+**[Install from Greasy Fork](https://greasyfork.org/scripts/613164-out-of-milk-skimmed-search-move-dedupe-your-lists)**
+
 ![Find duplicates showing two copies of coffee beans and three of milk, spread over several lists](screenshots/find-duplicates.png)
 
 ## What it does
@@ -24,7 +26,7 @@ Move, Go to List and Delete are also added to the site's own List Search page, w
 
 1. Install a userscript manager, such as [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
    - New to userscripts? In Chrome, Edge and other Chromium browsers, go to `chrome://extensions`, click **Details** on your userscript manager and turn on **Allow User Scripts**. Without it, no scripts run. (In older versions, turn on **Developer mode** on that page instead.)
-2. Open [`out-of-milk-skimmed.user.js`](out-of-milk-skimmed.user.js) and choose **Raw**. Your userscript manager will offer to install it.
+2. Install it from [Greasy Fork](https://greasyfork.org/scripts/613164-out-of-milk-skimmed-search-move-dedupe-your-lists). Or open [`out-of-milk-skimmed.user.js`](out-of-milk-skimmed.user.js) here and choose **Raw**, and your userscript manager will offer to install it.
 3. Open [your shopping lists](https://web.outofmilk.com/shoppinglist.aspx).
 
 Tested with Tampermonkey in Chrome.
